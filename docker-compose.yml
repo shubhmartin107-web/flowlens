@@ -1,0 +1,18 @@
+services:
+  flowlens:
+    build: .
+    ports:
+      - "7860:7860"
+      - "8000:8000"
+    volumes:
+      - flowlens_data:/root/.flowlens
+    environment:
+      - FLOWLENS_DASHBOARD_HOST=0.0.0.0
+      - FLOWLENS_API_HOST=0.0.0.0
+      - FLOWLENS_STORAGE_BACKEND=sqlite
+      - FLOWLENS_LLM_PROVIDER=${FLOWLENS_LLM_PROVIDER:-none}
+      - FLOWLENS_LLM_API_KEY=${FLOWLENS_LLM_API_KEY:-}
+    command: flowlens dashboard
+
+volumes:
+  flowlens_data:
