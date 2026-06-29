@@ -290,7 +290,7 @@ generate fix suggestions.
 ## Development
 
 ```bash
-git clone https://github.com/flowlens/flowlens
+git clone https://github.com/shubhmartin107-web/flowlens
 cd flowlens
 
 # Install with dev dependencies

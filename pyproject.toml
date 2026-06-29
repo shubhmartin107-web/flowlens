@@ -46,8 +46,8 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/flowlens/flowlens"
-Issues = "https://github.com/flowlens/flowlens/issues"
+Homepage = "https://github.com/shubhmartin107-web/flowlens"
+Issues = "https://github.com/shubhmartin107-web/flowlens/issues"
 
 [project.scripts]
 flowlens = "flowlens.cli.main:cli"
